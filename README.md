@@ -1,79 +1,255 @@
-Sunrise 48-Hour AI Challenge
+# 🏥 Sunrise 48-Hour AI Challenge
+### 🤖 Where Can AI Help a Hospital, and Where Can It Embarrass Us?
+**An Evidence-Based Answer to the CEO**
 
-Where can AI help a hospital, and where can it embarrass us? An evidence-based answer to the CEO.
 
-Assessment 1 activity for Prompt Engineering, AI & ML, MBA Healthcare, Chitkara Business School (9 December 2026).
+🎓 **MBA Healthcare Management** | Chitkara Business School  
+📅 **Assessment 1 – Prompt Engineering, AI & ML**  
+📍 **Sunrise Multispeciality Hospital, Ludhiana**
 
-Sunrise Multispeciality Hospital and everyone in the case are fictional. All numbers are fictional and simplified for the exercise. No real patient names or details were entered into any AI tool.
+## 🌟 1. Project Overview
 
-About this project
+Imagine joining a 250-bed multispeciality hospital as a Management Trainee. On your third day, the CEO challenges you to investigate how Artificial Intelligence (AI) can improve hospital management.
+---
 
-It is the third day of a Management Trainee's job at Sunrise Multispeciality Hospital, a 250-bed private hospital in Ludhiana. CEO Dr. Kavita Bedi gives the trainee 48 hours to test AI on four real problems and report back with proof, not hype. One board director says the competitor uses AI everywhere. Another says AI is dangerous because ChatGPT once gave him a study that does not exist.
+## 🎯 2. The Four Missions
 
-This repository holds the full record of that work: every prompt tried, every AI answer, every mistake caught, and a final recommendation to the CEO.
+This project explores four practical applications of AI in healthcare management.
 
-The four missions
-Mission	Skill tested	Question	Result
-1. The trust test	Comparing AI tools	Can we trust AI to give real, published studies?	ChatGPT, Claude and Gemini were asked for two Indian dialysis studies. Scores were 3, 4 and 3 out of 5 (average 3.3). Claude was the most open about what it had not checked. ChatGPT's second citation changed between answers, and Gemini gave no DOI or PMID for its claims.
-2. The patient letter	Zero-shot prompting	Can AI write clear fasting instructions for patients?	A lazy prompt averaged 2.8 / 5. A strong Role-Task-Context-Format-Constraints prompt averaged 4.6 / 5. The task did not change, only the context did.
-3. The complaint pile	Few-shot prompting	Can AI sort patient complaints into five categories?	Zero-shot: 9 of 10 clear (90.0%). With 3 solved examples: 3 of 3. Combined: 12 of 13 (92.3%). Complaint #9 (a 7-hour cashless approval delay) confused the AI: Waiting time or Billing.
-4. The dialysis decision	Chain-of-thought	Should Sunrise open a 10-machine dialysis unit?	Go with conditions. See the numbers below.
-Mission 4 in numbers
+### 🔍 Mission 1: The Trust Test
+**Skill: Comparing AI Tools**
 
-Data pack: 10 machines, 3 sessions per machine per day, 26 working days a month, Rs 2,500 per session, variable cost 45% of the bill, fixed cost Rs 6 lakh a month, setup cost Rs 1.5 crore.
+**Objective:** Evaluate whether AI tools can identify genuine published Indian dialysis research studies.
 
-	70% occupancy	55% occupancy
-Sessions per month (capacity 780)	546	429
-Revenue	Rs 13,65,000	Rs 10,72,500
-Monthly profit	Rs 1,50,750	(Rs 10,125)
-Break-even	437 sessions (56.0% occupancy)	437 sessions (56.0% occupancy)
-Payback on Rs 1.5 crore	99.5 months (about 8.3 years)	Never
+**Tools Tested:** ChatGPT, Claude and Gemini.
 
-The twist. The district hospital 3 km away offers free dialysis under the Pradhan Mantri National Dialysis Programme (PMNDP), and many Sunrise patients hold PM-JAY cards. Checked on government sources:
+| AI Tool | Score (Out of 5) |
+|---|---:|
+| ChatGPT | 3/5 |
+| Claude | 4/5 |
+| Gemini | 3/5 |
+| **Average** | **3.3/5** |
 
-Verified: about 2.2 lakh new kidney-failure patients a year and 3.4 crore sessions of demand (pmndp.mohfw.gov.in).
-Verified: PMNDP dialysis is free for Below Poverty Line patients at district hospitals. It is not free for everyone.
-Verified: the PMNDP portal is linked with PM-JAY empanelled hospitals (Rajya Sabha answer, 4 February 2025).
-Not proven: that non-BPL patients get a subsidised rate (found only on a secondary website).
-Could not prove: the PM-JAY payment per dialysis session. The Rs 1,500 used in the scenarios is an assumption, not an official figure.
+💡 **Key Findings:**
+- Claude was more transparent about information it had not verified.
+- ChatGPT's second research citation changed between answers.
+- Gemini did not provide DOI or PMID identifiers for its claims.
 
-With that assumed rate, 30% PM-JAY patients at 70% occupancy gives a loss of about Rs 13,050 a month. A PM-JAY share above about 27.6% turns even 70% occupancy into a loss.
+**Learning:** AI-generated research references must always be verified against original publications.
 
-Verdict: Go with conditions. Conditions: get PM-JAY empanelment and the real session rate in writing, secure referral commitments for about 65% occupancy before ordering machines, and cap the PM-JAY share.
+---
 
-Key lessons
-AI is strong at structured calculation and drafting when the prompt is detailed and every figure is checked.
-AI is weaker at research facts. Citations and numbers need checking against the original source.
-Specific context turns a weak answer into a useful one (Mission 2: 2.8 to 4.6).
-Examples help, but three examples are too few to prove accuracy gains (Mission 3).
-A slip such as 55.9% vs 56.0% break-even matters here, because 55% occupancy sits just below break-even.
-Repository contents
-File	What it is
-README.md	This file
-Note_to_Dr_Bedi.docx	One-page note to the CEO (page 1), with an annex of evidence from Missions 1 to 4
-Note_to_Dr_Bedi.xlsx	Combined AI Diary workbook with all four missions
-Workbook sheets (Note_to_Dr_Bedi.xlsx)
-Sheets	Mission
-Index	Map of all sheets
-M1 AI Diary, M1 Score Guide	Mission 1: tools compared, what was wrong, better prompts, scores
-M2 Scorecard, M2 Prompt Changes, M2 Rubric	Mission 2: lazy vs strong prompt
-Comparison, Run 1 Zero-Shot, Run 2 Solved Examples	Mission 3: complaint classification and accuracy
-M4 Model, M4 PMJAY Scenarios, M4 Fact Check, M4 Verdict & AI Log	Mission 4: dialysis model, PM-JAY twist, fact check, verdict
+### 📝 Mission 2: The Patient Letter
+**Skill: Zero-Shot Prompting**
 
-All Mission 4 figures are live formulas, so changing the blue input cells or the occupancy levers recalculates everything. Open the file in Excel, or upload it to Google Sheets.
+**Objective:** Generate clear preoperative fasting instructions for patients in English, Hindi and Punjabi.
 
-How to use
-Start with Note_to_Dr_Bedi.docx. Page 1 is the CEO note.
-Open Note_to_Dr_Bedi.xlsx and begin at the Index sheet.
-To test your own assumptions, change the occupancy or PM-JAY rate cells in M4 Model and M4 PMJAY Scenarios.
-Golden rules followed
-A wrong AI answer that was caught is worth more than a right one that was not checked.
-No real patient name or detail was typed into any AI tool.
-AI output was checked, not copy-pasted.
-AI use disclosure
+The task involved comparing a basic prompt with a structured prompt using the Role-Task-Context-Format-Constraints approach.
 
-AI tools (ChatGPT, Claude and Gemini) were the subjects of the experiments in this project. Claude was also used to help build the spreadsheet model and format the documents. (Edit this line to say exactly how you used AI. The brief asks for the CEO note to be in your own words, with a one-line note if AI was used only to check grammar.)
+| Prompt Type | Average Score |
+|---|---:|
+| 😴 Lazy Prompt | 2.8/5 |
+| 🚀 Strong Prompt | 4.6/5 |
 
-Author
+📈 **Key Learning:**
 
-Vivek Gaind, MBA Healthcare, Chitkara Business School
+A well-structured prompt significantly improved the quality and usefulness of the response.
+
+The task remained the same. The difference was the quality of instructions and context provided to AI.
+
+---
+
+### 📂 Mission 3: The Complaint Pile
+**Skill: Few-Shot Prompting**
+
+**Objective:** Test whether AI can classify hospital complaints into appropriate administrative categories.
+
+The experiment compared zero-shot prompting with few-shot prompting using solved examples.
+
+| Evaluation | Correct Classification |
+|---|---:|
+| Zero-Shot | 9/10 (90.0%) |
+| Few-Shot | 3/3 (100%) |
+| Combined | 12/13 (92.3%) |
+
+🔎 **Important Observation:**
+
+Complaint #9 involved a seven-hour delay in cashless approval.
+
+AI struggled to distinguish between:
+- ⏳ Waiting Time
+- 💳 Billing and Insurance
+
+**Learning:** Examples help AI understand classification patterns, but ambiguous healthcare complaints still require human judgment.
+
+---
+
+### 💰 Mission 4: The Dialysis Decision
+**Skill: Chain-of-Thought Prompting and Financial Analysis**
+
+**Objective:** Evaluate whether Sunrise Multispeciality Hospital should establish a 10-machine dialysis unit.
+
+#### 📊 Financial Assumptions
+
+| Parameter | Value |
+|---|---:|
+| Dialysis Machines | 10 |
+| Sessions per Machine per Day | 3 |
+| Working Days per Month | 26 |
+| Charge per Session | ₹2,500 |
+| Variable Cost | 45% |
+| Monthly Fixed Cost | ₹6,00,000 |
+| Initial Setup Cost | ₹1.5 Crore |
+| Total Monthly Capacity | 780 Sessions |
+
+#### 📈 Financial Scenario Comparison
+
+| Parameter | 70% Occupancy | 55% Occupancy |
+|---|---:|---:|
+| Monthly Sessions | 546 | 429 |
+| Revenue | ₹13,65,000 | ₹10,72,500 |
+| Monthly Profit/Loss | ₹1,50,750 | -₹10,125 |
+| Break-Even Occupancy | 56.0% | 56.0% |
+| Payback Period | 8.3 Years | Not Achieved |
+
+#### ⚠️ The PM-JAY Challenge
+
+The analysis identified an important external factor: the availability of free dialysis services through the Pradhan Mantri National Dialysis Programme (PMNDP) at district hospitals for eligible Below Poverty Line patients.
+
+**Fact-Checking Results:**
+
+- ✅ Approximately 2.2 lakh new kidney-failure patients annually and 3.4 crore sessions of demand were reported on the PMNDP portal.
+- ✅ Free PMNDP dialysis is available to eligible BPL patients at district hospitals.
+- ✅ The PMNDP portal is linked with PM-JAY empanelled hospitals, as referenced in a Rajya Sabha answer dated 4 February 2025.
+- ⚠️ Subsidised rates for non-BPL patients could not be established from a reliable primary source.
+- ⚠️ The official PM-JAY payment per dialysis session could not be verified. ₹1,500 was used only as a financial modelling assumption.
+
+#### 📉 Additional Financial Risk
+
+Using the assumed PM-JAY reimbursement rate:
+
+- At 70% occupancy with 30% PM-JAY patients, the estimated monthly loss is approximately ₹13,050.
+- A PM-JAY patient share above approximately 27.6% can turn the 70% occupancy scenario into a loss.
+
+#### 🏆 Final Recommendation: GO WITH CONDITIONS
+
+Sunrise should consider establishing the dialysis unit only after meeting these conditions:
+
+1. Obtain PM-JAY empanelment and written confirmation of the actual reimbursement rate.
+2. Secure referral commitments to support approximately 65% occupancy before purchasing machines.
+3. Establish a controlled PM-JAY patient mix based on verified reimbursement economics.
+
+**Learning:** Healthcare investment decisions require more than financial calculations. Government schemes, reimbursement structures, competition and patient affordability can significantly influence profitability.
+
+---
+
+## 🧠 3. Major Learnings from the Challenge
+
+| Learning Area | Key Takeaway |
+|---|---|
+| 🔍 AI Research | Always verify citations and published evidence. |
+| ✍️ Prompt Engineering | Detailed prompts produce more useful responses. |
+| 📚 Few-Shot Learning | Examples help AI understand expected outputs. |
+| 📊 Financial Analysis | AI can support structured calculations, but assumptions must be checked. |
+| 🏥 Healthcare Management | Human judgment remains essential in operational decisions. |
+
+### 💡 Five Key Takeaways
+
+1. AI performs better when instructions, context and output requirements are clearly defined.
+2. AI-generated research should never be accepted without source verification.
+3. Prompt engineering can improve patient communication and administrative workflows.
+4. Financial assumptions and calculations must be independently checked.
+5. AI should support healthcare professionals and managers, not replace their judgment.
+
+---
+
+## 📁 4. Repository Structure
+
+The repository contains the following deliverables:
+
+| File Name | Description |
+|---|---|
+| 📄 `README.md` | Project overview and complete summary |
+| 📝 `Note_to_Dr_Bedi.docx` | One-page CEO recommendation with supporting evidence annex |
+| 📊 `Note_to_Dr_Bedi.xlsx` | Combined AI Diary workbook covering all four missions |
+
+### 📊 Excel Workbook – Sheet Guide
+
+| Worksheet | Mission |
+|---|---|
+| `Index` | Overview of all workbook sheets |
+| `M1 AI Diary` | AI tools, responses, errors and evaluation |
+| `M1 Score Guide` | Mission 1 scoring criteria |
+| `M2 Scorecard` | Lazy vs. strong prompt comparison |
+| `M2 Prompt Changes` | Prompt improvement analysis |
+| `M2 Rubric` | Evaluation criteria |
+| `Comparison` | Mission 3 accuracy comparison |
+| `Run 1 Zero-Shot` | Initial complaint classification |
+| `Run 2 Solved Examples` | Few-shot classification |
+| `M4 Model` | Dialysis financial calculations |
+| `M4 PMJAY Scenarios` | PM-JAY financial scenarios |
+| `M4 Fact Check` | Verification of government-related claims |
+| `M4 Verdict & AI Log` | Final recommendation and AI usage record |
+
+📌 **Interactive Excel Feature:** Mission 4 contains live formulas. Changing blue input cells and occupancy assumptions recalculates the financial results.
+
+---
+
+## 🚀 5. How to Explore This Repository
+
+Follow these steps to understand the project:
+
+1. 📖 Start with `Note_to_Dr_Bedi.docx` to read the final recommendation to the CEO.
+2. 📊 Open `Note_to_Dr_Bedi.xlsx` and begin with the `Index` worksheet.
+3. 🔍 Explore the individual mission worksheets to understand the experiments.
+4. 🧮 Modify occupancy and PM-JAY assumptions in the Mission 4 sheets to explore different financial scenarios.
+
+---
+
+## 🛡️ 6. Responsible AI Principles
+
+This project follows three important principles:
+
+- 🔎 **Verify Before Trusting:** An incorrect AI answer that is identified and corrected is more valuable than an unchecked answer that appears correct.
+- 🔐 **Protect Patient Privacy:** No real patient names or personal details were entered into AI tools.
+- 👨‍⚕️ **Human Oversight:** AI-generated information was reviewed and evaluated rather than blindly copied.
+
+---
+
+## 🤖 7. AI Tools & Usage Disclosure
+
+The following AI tools were used during the experiments:
+
+- ChatGPT
+- Claude
+- Gemini
+
+Claude was additionally used to assist with spreadsheet modelling and document formatting.
+
+AI-generated outputs were evaluated, checked and reviewed as part of the learning process.
+
+*The final disclosure should accurately reflect the actual contribution of each AI tool and any human review.*
+
+---
+
+## 👨‍🎓 8. Project Author
+
+**Vivek**  
+🎓 MBA Healthcare Management  
+🏛️ Chitkara Business School, Chitkara University
+
+**Course:** Prompt Engineering, AI & ML  
+**Project:** Sunrise 48-Hour AI Challenge  
+**Assessment:** Assessment 1
+
+---
+
+<p align="center">
+
+### 🌍 Bridging Artificial Intelligence and Healthcare Management
+
+**AI is not about replacing healthcare professionals. It is about helping them make better-informed decisions, improve hospital operations and deliver better patient experiences.**
+
+⭐ *Evidence over hype. Verification over assumptions. Better decisions through responsible AI.*
+
+</p>
