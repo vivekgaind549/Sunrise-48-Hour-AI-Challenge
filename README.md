@@ -246,6 +246,3 @@ AI-generated outputs were evaluated, checked and reviewed as part of the learnin
 
 **AI is not about replacing healthcare professionals. It is about helping them make better-informed decisions, improve hospital operations and deliver better patient experiences.**
 
-⭐ *Evidence over hype. Verification over assumptions. Better decisions through responsible AI.*
-
-</p>
