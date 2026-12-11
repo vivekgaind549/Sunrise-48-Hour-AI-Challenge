@@ -242,11 +242,7 @@ AI-generated outputs were evaluated, checked and reviewed as part of the learnin
 **Project:** Sunrise 48-Hour AI Challenge  
 **Assessment:** Assessment 1
 
----
 
-<p align="center">
-
-### 🌍 Bridging Artificial Intelligence and Healthcare Management
 
 **AI is not about replacing healthcare professionals. It is about helping them make better-informed decisions, improve hospital operations and deliver better patient experiences.**
 
